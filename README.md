@@ -11,7 +11,9 @@ Lulusan S1 **Teknik Informatika** (UNIKOM, Bandung) yang suka membangun aplikasi
 | Proyek | Isi |
 |---|---|
 | [jasaq-api](https://github.com/Afirdo06/jasaq-api) | Backend JASAQ: Laravel 13, Sanctum, Midtrans, alur escrow, OTP, RBAC |
-| [Jasaq](https://github.com/Afirdo06/Jasaq) | Frontend JASAQ: React 19, TypeScript, Vite ([demo](https://jasaq.my.id)) |
+| [Jasaq](https://github.com/Afirdo06/Jasaq) | Frontend JASAQ: React 19, TypeScript, Vite. Backend tidak dihosting; jalankan lokal sesuai README |
+| [futsalin](https://github.com/Afirdo06/futsalin) | REST API pemesanan lapangan futsal: Laravel 13, anti-bentrok jadwal, 30 tes |
+| [dompet-api](https://github.com/Afirdo06/dompet-api) | REST API pencatat keuangan dengan Go: CRUD, tes, Docker, CI |
 | [portofolio](https://github.com/Afirdo06/portofolio) | Situs portofolio saya ([lihat](https://afirdo06.github.io/portofolio/)) |
 | [TopUp](https://github.com/Afirdo06/TopUp) | Aplikasi layanan TopUp: PHP, CodeIgniter 4, MySQL |
 
